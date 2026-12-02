@@ -53,6 +53,9 @@
   }
   $$('.nav-item').forEach(button => button.addEventListener('click', () => showView(button.dataset.view)));
   $$('[data-go]').forEach(button => button.addEventListener('click', () => showView(button.dataset.go)));
+  $$('[data-scroll]').forEach(button => button.addEventListener('click', () => {
+    document.querySelector(button.dataset.scroll)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }));
 
   const dialog = $('#settingsDialog');
   function openSettings() {
