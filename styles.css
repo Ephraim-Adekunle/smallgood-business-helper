@@ -163,3 +163,56 @@ html[data-theme="dark"] .showcase-badge small{color:#a4b0a5}
 @media(max-width:900px){.landing-hero{grid-template-columns:minmax(0,1.05fr) minmax(260px,.95fr);gap:18px;padding:25px}.landing-copy h1{font-size:37px}.hero-trust{gap:8px}}
 @media(max-width:760px){.landing-hero{grid-template-columns:1fr;gap:21px;padding:23px 22px;margin-bottom:25px}.landing-copy{max-width:none}.landing-copy h1{font-size:36px}.landing-copy>p{font-size:12px}.hero-showcase{width:min(100%,430px);justify-self:center;margin:0 auto;padding-left:9px}.showcase-badge{left:0}}
 @media(max-width:500px){.landing-hero{padding:20px 16px;gap:18px;border-radius:14px;margin-top:0}.landing-copy h1{font-size:30px;letter-spacing:-1.2px;margin:13px 0 9px}.landing-copy>p{font-size:11px}.hero-actions{gap:12px;margin:16px 0 14px}.hero-primary{padding:0 12px;font-size:10px}.hero-secondary{font-size:9px}.hero-trust{font-size:7px;gap:7px}.hero-trust span{gap:3px}.hero-trust b{width:12px;height:12px}.showcase-body{padding:14px}.showcase-badge{left:0}}
+
+/* Indigo and coral color system */
+:root{--ink:#24263b;--muted:#74778b;--line:#e4e5ef;--paper:#f7f7fc;--white:#fff;--green:#4c53b9;--green-dark:#353b9a;--pale:#eef0ff;--orange:#f47b61;--peach:#fff0ea;--lilac:#f0edff;--mint:#e7f6f2;--shadow:0 12px 34px #28264a0b;--action:#bd4534;--action-hover:#9e3528}
+.button-primary{background:var(--action);color:#fff}
+.button-primary:hover{background:var(--action-hover)}
+.button-primary span{color:#ffe2d9}
+.nav-item:hover,.nav-item.active{background:#eeefff;color:#454cae}
+.nav-icon{color:#6671c9}
+.text-link{color:#454cae}
+.howto-panel{background:#f0f0fb;border-color:#e1e2f1}
+.howto-heading h2{color:#333653}
+.howto-step{border-color:#e3e4f0}
+.howto-number{color:#5059b5}
+.delivery-result{background:#edf4f7;border-color:#dce8ef}
+.result-amount{color:#424caf}
+.result-breakdown div span:last-child{color:#4e579e}
+.result-share{color:#454cae;border-color:#dce0f2}
+.landing-hero{background:linear-gradient(125deg,#eff1ff 0%,#f2f0fb 55%,#fff0eb 100%);border-color:#e3e4f0}
+.hero-kicker{color:#515bb2}
+.hero-kicker span{background:#6974d3;box-shadow:0 0 0 4px #6974d324}
+.landing-copy h1{color:#24263b}
+.landing-copy h1 span{color:#4c53b9}
+.hero-secondary{color:#4c53b9}
+.hero-secondary:hover{color:#30388f}
+.hero-trust b{background:#e7e9ff;color:#4e56b7}
+.showcase-mark{background:#4c53b9}
+.showcase-badge>span:first-child{background:#fff0ea;color:#bd4936}
+html[data-theme="dark"]{--ink:#eff1fc;--muted:#a5a9bc;--line:#303650;--paper:#0f1423;--white:#191f32;--green:#b7beff;--green-dark:#989fff;--pale:#252b46;--orange:#ff977d;--peach:#472d2a;--lilac:#302b4a;--mint:#203c3a;--shadow:0 12px 34px #0000003a;--action:#ff967d;--action-hover:#ffad99}
+html[data-theme="dark"] body{background:#0f1423;color:#eff1fc}
+html[data-theme="dark"] .sidebar,html[data-theme="dark"] .topbar{background:#141a2b;border-color:#303650}
+html[data-theme="dark"] .nav-item:hover,html[data-theme="dark"] .nav-item.active{background:#272d4b;color:#c7cdff}
+html[data-theme="dark"] .nav-icon{color:#aeb8ff}
+html[data-theme="dark"] .accent-stat,html[data-theme="dark"] .howto-panel{background:#202641;border-color:#343b5d}
+html[data-theme="dark"] .howto-heading h2,html[data-theme="dark"] .howto-step strong{color:#eef0ff}
+html[data-theme="dark"] .howto-number{color:#bec5ff}
+html[data-theme="dark"] .howto-step{border-color:#39415f}
+html[data-theme="dark"] .delivery-result{background:#1c293a;border-color:#34465c}
+html[data-theme="dark"] .result-amount,html[data-theme="dark"] .result-breakdown div span:last-child{color:#c3caff}
+html[data-theme="dark"] .result-share{background:#28324b;border-color:#465174;color:#e1e4ff}
+html[data-theme="dark"] .result-share:hover:not(:disabled){background:#333e5c}
+html[data-theme="dark"] .landing-hero{background:linear-gradient(125deg,#1a2140 0%,#222744 55%,#332635 100%);border-color:#343b5b}
+html[data-theme="dark"] .landing-copy h1{color:#f2f3ff}
+html[data-theme="dark"] .landing-copy h1 span{color:#b8c0ff}
+html[data-theme="dark"] .hero-kicker{color:#c3c9ff}
+html[data-theme="dark"] .hero-kicker span{background:#a9b5ff;box-shadow:0 0 0 4px #a9b5ff28}
+html[data-theme="dark"] .hero-secondary{color:#c6ccff}
+html[data-theme="dark"] .hero-secondary:hover{color:#f0f1ff}
+html[data-theme="dark"] .hero-trust b{background:#343c61;color:#e0e3ff}
+html[data-theme="dark"] .showcase-mark{background:#6976dc}
+html[data-theme="dark"] .showcase-badge>span:first-child{background:#49302d;color:#ffb19d}
+html[data-theme="dark"] .button-primary{background:#ff967d;color:#311710}
+html[data-theme="dark"] .button-primary:hover{background:#ffad99}
+html[data-theme="dark"] .button-primary span{color:#5b2519}
