@@ -46,6 +46,7 @@
   }
   $('#settingsButton').addEventListener('click', openSettings);
   $('#settingsButtonTop').addEventListener('click', openSettings);
+  $('#howtoProfile').addEventListener('click', openSettings);
   $('#cancelSettings').addEventListener('click', () => dialog.close());
   $('#settingsForm').addEventListener('submit', event => {
     event.preventDefault();

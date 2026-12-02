@@ -13,4 +13,11 @@ Open `index.html` in a modern browser, or serve this folder with any static web 
 - **Delivery fees:** calculate a quote from a starting fee, distance rate, and optional extra charge.
 - **Business profile:** set the seller name, contact or social handle, and currency.
 
+## How to use it
+
+1. Open Business profile to set the business name, contact, and currency.
+2. Create a receipt with the item, quantity, price, and payment status; then print it or share it through WhatsApp.
+3. Add customer balances and record payments as they come in.
+4. Calculate delivery by entering the distance, starting fee, and price per kilometer.
+
 Profile details and balance notes are saved in the current browser using local storage. They do not sync to other devices or get uploaded by this site. Clearing browser storage removes them. WhatsApp sharing opens WhatsApp with a prepared message; the seller chooses whether and where to send it.
