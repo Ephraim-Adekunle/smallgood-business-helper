@@ -25,7 +25,12 @@
     $('meta[name="theme-color"]').content = dark ? '#111713' : '#f7f6f2';
     if (save) storage.set('theme', dark ? 'dark' : 'light');
   }
-  applyTheme(storage.get('theme', 'dark'));
+  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+  const savedTheme = storage.get('theme', null);
+  applyTheme(savedTheme || (systemTheme.matches ? 'dark' : 'light'));
+  systemTheme.addEventListener?.('change', event => {
+    if (!storage.get('theme', null)) applyTheme(event.matches ? 'dark' : 'light');
+  });
   $('#themeToggle').addEventListener('click', () => {
     const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme, true);

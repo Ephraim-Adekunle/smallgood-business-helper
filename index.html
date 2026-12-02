@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f6f2">
+  <meta name="theme-color" content="#f7f7fc">
   <title>Jim Business - Helper — your business, sorted</title>
   <script>
     if (window.location.hostname === 'smallgood-business-helper.onrender.com') {
@@ -13,11 +13,14 @@
   <script>
     try {
       const savedTheme = JSON.parse(localStorage.getItem('smallgood.theme'));
-      if (savedTheme !== 'light') document.documentElement.dataset.theme = 'dark';
-    } catch { document.documentElement.dataset.theme = 'dark'; }
+      const useDarkTheme = savedTheme === 'dark' || (savedTheme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      if (useDarkTheme) document.documentElement.dataset.theme = 'dark';
+    } catch {
+      if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+    }
   </script>
   <link rel="stylesheet" href="styles.css?v=de10d60">
-  <script src="app.js" defer></script>
+  <script src="app.js?v=system-theme" defer></script>
 </head>
 <body>
   <div class="app-shell">
