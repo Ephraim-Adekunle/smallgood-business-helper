@@ -10,6 +10,9 @@
       window.location.replace(`https://jim-business-helper.onrender.com${window.location.pathname}${window.location.search}${window.location.hash}`);
     }
   </script>
+  <script>
+    try { if (JSON.parse(localStorage.getItem('smallgood.theme')) === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
@@ -31,7 +34,7 @@
     </aside>
 
     <main class="main-content">
-      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">j.</span> jim business - helper<span class="brand-dot">.</span></div><div class="topbar-note"><span class="status-dot"></span> Your business desk</div><button class="profile-chip" id="settingsButtonTop"><span class="avatar small">J</span><span id="topBusinessName">Your business</span><span class="chevron">⌄</span></button></header>
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">j.</span> jim helper<span class="brand-dot">.</span></div><div class="topbar-note"><span class="status-dot"></span> Your business desk</div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span class="theme-toggle-icon" id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Dark theme</span></button><button class="profile-chip" id="settingsButtonTop"><span class="avatar small">J</span><span id="topBusinessName">Your business</span><span class="chevron">⌄</span></button></header>
 
       <section class="view active" id="view-home">
         <div class="welcome-row"><div><div class="eyebrow">YOUR EVERYDAY BUSINESS HELPER</div><h1>Good business,<br><span>made simpler.</span></h1><p class="intro">Small tools for the work you do every day.</p></div><div class="welcome-art" aria-hidden="true"><span class="art-sun"></span><span class="art-bag">✿</span><span class="art-star">✦</span></div></div>

@@ -14,6 +14,7 @@ Open `index.html` in a modern browser, or serve this folder with any static web 
 - **Customer balances:** save amounts due, record partial payments, mark a balance paid, and remove an entry.
 - **Delivery fees:** calculate a quote from a starting fee, distance rate, and optional extra charge.
 - **Business profile:** set the seller name, contact or social handle, and currency.
+- **Light and dark themes:** switch between the light and dark appearance; the choice is remembered in the browser.
 
 ## How to use it
 

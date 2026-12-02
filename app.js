@@ -15,6 +15,21 @@
     const el = $('#toast'); el.textContent = message; el.classList.add('show');
     clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
   }
+  function applyTheme(theme, save = false) {
+    const dark = theme === 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    $('#themeIcon').textContent = dark ? '☀' : '☾';
+    $('#themeLabel').textContent = dark ? 'Light theme' : 'Dark theme';
+    $('#themeToggle').setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`);
+    $('#themeToggle').setAttribute('aria-pressed', String(dark));
+    $('meta[name="theme-color"]').content = dark ? '#111713' : '#f7f6f2';
+    if (save) storage.set('theme', dark ? 'dark' : 'light');
+  }
+  applyTheme(storage.get('theme', 'light'));
+  $('#themeToggle').addEventListener('click', () => {
+    const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(nextTheme, true);
+  });
   function money(value, currency = profile.currency) {
     const amount = Number(value) || 0;
     try { return new Intl.NumberFormat(undefined, { style: 'currency', currency, maximumFractionDigits: 2 }).format(amount); }
