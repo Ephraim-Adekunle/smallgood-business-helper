@@ -37,7 +37,14 @@
       <header class="topbar"><div class="mobile-brand"><span class="brand-mark">j.</span> jim helper<span class="brand-dot">.</span></div><div class="topbar-note"><span class="status-dot"></span> Your business desk</div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span class="theme-toggle-icon" id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Dark theme</span></button><button class="profile-chip" id="settingsButtonTop"><span class="avatar small">J</span><span id="topBusinessName">Your business</span><span class="chevron">⌄</span></button></header>
 
       <section class="view active" id="view-home">
-        <div class="welcome-row"><div><div class="eyebrow">YOUR EVERYDAY BUSINESS HELPER</div><h1>Good business,<br><span>made simpler.</span></h1><p class="intro">Small tools for the work you do every day.</p></div><div class="welcome-art" aria-hidden="true"><span class="art-sun"></span><span class="art-bag">✿</span><span class="art-star">✦</span></div></div>
+        <div class="welcome-row"><div><div class="eyebrow">YOUR BUSINESS TOOLS</div><h1>What do you need<br><span>today?</span></h1><p class="intro">Choose a task below to get started.</p></div><div class="welcome-art" aria-hidden="true"><span class="art-sun"></span><span class="art-bag">✿</span><span class="art-star">✦</span></div></div>
+        <div class="section-heading home-tools-heading"><div><div class="eyebrow">START WITH ONE SIMPLE TASK</div><h2>Choose a tool</h2></div><span class="today-label" id="todayLabel"></span></div>
+        <div class="tools-grid">
+          <button class="tool-card receipt-card" data-go="receipt"><span class="tool-art receipt-art"><span>▤</span><i>✦</i></span><span class="tool-copy"><small>MAKE IT OFFICIAL</small><strong>Create a receipt</strong><span>Add a sale, then print it or share on WhatsApp.</span></span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card debt-card" data-go="debts"><span class="tool-art debt-art"><span>◷</span><i>+</i></span><span class="tool-copy"><small>KEEP IT IN SIGHT</small><strong>Track a balance</strong><span>Save what a customer owes and record payments.</span></span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card delivery-card" data-go="delivery"><span class="tool-art delivery-art"><span>↗</span><i>✦</i></span><span class="tool-copy"><small>QUOTE WITH CONFIDENCE</small><strong>Work out delivery</strong><span>Get a quick fee from distance and your rates.</span></span><span class="tool-arrow">↗</span></button>
+        </div>
+        <div class="section-heading snapshot-heading"><div><div class="eyebrow">A QUICK LOOK AT YOUR BUSINESS</div><h2>Your snapshot</h2></div></div>
         <div class="stats-grid">
           <article class="stat-card"><div class="stat-top"><span>Still to collect</span><span class="stat-icon peach">↗</span></div><strong id="totalOwed">₦0</strong><small>From customers who owe you</small></article>
           <article class="stat-card"><div class="stat-top"><span>Customers owing</span><span class="stat-icon lilac">◷</span></div><strong id="customerCount">0</strong><small>Balances you’re keeping an eye on</small></article>
@@ -52,12 +59,6 @@
             <button class="howto-step" data-go="delivery"><span class="howto-number">04</span><strong>Quote delivery</strong><small>Enter your distance and rates to work out a delivery fee.</small></button>
           </div>
         </section>
-        <div class="section-heading"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Your tools</h2></div><span class="today-label" id="todayLabel"></span></div>
-        <div class="tools-grid">
-          <button class="tool-card receipt-card" data-go="receipt"><span class="tool-art receipt-art"><span>▤</span><i>✦</i></span><span class="tool-copy"><small>MAKE IT OFFICIAL</small><strong>Create a receipt</strong><span>Put the details in, then send it by WhatsApp.</span></span><span class="tool-arrow">↗</span></button>
-          <button class="tool-card debt-card" data-go="debts"><span class="tool-art debt-art"><span>◷</span><i>+</i></span><span class="tool-copy"><small>KEEP IT IN SIGHT</small><strong>Track a balance</strong><span>Remember who owes what, and what’s been paid.</span></span><span class="tool-arrow">↗</span></button>
-          <button class="tool-card delivery-card" data-go="delivery"><span class="tool-art delivery-art"><span>↗</span><i>✦</i></span><span class="tool-copy"><small>QUOTE WITH CONFIDENCE</small><strong>Work out delivery</strong><span>Get a quick fee from distance and your rate.</span></span><span class="tool-arrow">↗</span></button>
-        </div>
         <footer class="page-foot"><span>Made for the people making things happen.</span><span>Your information stays on this device <b>•</b></span></footer>
       </section>
 
