@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6f2">
   <title>Jim Business - Helper — your business, sorted</title>
+  <script>
+    if (window.location.hostname === 'smallgood-business-helper.onrender.com') {
+      window.location.replace(`https://jim-business-helper.onrender.com${window.location.pathname}${window.location.search}${window.location.hash}`);
+    }
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>

@@ -2,6 +2,8 @@
 
 A small, phone-friendly business helper for independent sellers. It runs as a static website with no install step or account required.
 
+Live site: https://jim-business-helper.onrender.com/
+
 ## Open it
 
 Open `index.html` in a modern browser, or serve this folder with any static web host. For example, from this folder run `python3 -m http.server 8000` and visit `http://localhost:8000`.
