@@ -1,4 +1,4 @@
-# SmallGood
+# Jim Business - Helper
 
 A small, phone-friendly business helper for independent sellers. It runs as a static website with no install step or account required.
 

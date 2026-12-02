@@ -25,8 +25,8 @@
   function setProfileUI() {
     const name = profile.name.trim() || 'Your business';
     $('#sideBusinessName').textContent = name; $('#topBusinessName').textContent = name;
-    $('.profile .avatar').textContent = name === 'Your business' ? 'S' : name[0].toUpperCase();
-    $('.profile-chip .avatar').textContent = name === 'Your business' ? 'S' : name[0].toUpperCase();
+    $('.profile .avatar').textContent = name === 'Your business' ? 'J' : name[0].toUpperCase();
+    $('.profile-chip .avatar').textContent = name === 'Your business' ? 'J' : name[0].toUpperCase();
     $('#previewBusiness').textContent = name;
     $('#previewContact').textContent = profile.contact.trim() || 'Sales receipt';
     renderDebts(); updateReceipt();

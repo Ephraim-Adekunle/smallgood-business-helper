@@ -1,4 +1,4 @@
-name: Deploy SmallGood to GitHub Pages
+name: Deploy Jim Business Helper to GitHub Pages
 
 on:
   push:
