@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>SmallGood — your business, sorted</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="SmallGood home"><span class="brand-mark">s.</span><span>smallgood<span class="brand-dot">.</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-item" data-view="receipt"><span class="nav-icon">▤</span> New receipt</button>
+        <button class="nav-item" data-view="debts"><span class="nav-icon">◷</span> Customers owing <span class="nav-count" id="navDebtCount">0</span></button>
+        <button class="nav-item" data-view="delivery"><span class="nav-icon">↗</span> Delivery fees</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card"><span class="tip-icon">✦</span><strong>Little steps add up.</strong><p>Keep your sales tidy and your day a little lighter.</p></div>
+        <div class="profile"><div class="avatar">S</div><div><strong id="sideBusinessName">Your business</strong><small>Business profile</small></div><button class="icon-button" id="settingsButton" aria-label="Edit business profile">⚙</button></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark">s.</span> smallgood<span class="brand-dot">.</span></div><div class="topbar-note"><span class="status-dot"></span> Your business desk</div><button class="profile-chip" id="settingsButtonTop"><span class="avatar small">S</span><span id="topBusinessName">Your business</span><span class="chevron">⌄</span></button></header>
+
+      <section class="view active" id="view-home">
+        <div class="welcome-row"><div><div class="eyebrow">YOUR EVERYDAY BUSINESS HELPER</div><h1>Good business,<br><span>made simpler.</span></h1><p class="intro">Small tools for the work you do every day.</p></div><div class="welcome-art" aria-hidden="true"><span class="art-sun"></span><span class="art-bag">✿</span><span class="art-star">✦</span></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Still to collect</span><span class="stat-icon peach">↗</span></div><strong id="totalOwed">₦0</strong><small>From customers who owe you</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Customers owing</span><span class="stat-icon lilac">◷</span></div><strong id="customerCount">0</strong><small>Balances you’re keeping an eye on</small></article>
+          <article class="stat-card accent-stat"><div class="stat-top"><span>Quick delivery quote</span><span class="stat-icon mint">✦</span></div><strong>Ready in seconds</strong><small>Distance + your rate = a clear fee</small><button class="text-link" data-go="delivery">Calculate a delivery fee <span>→</span></button></article>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Your tools</h2></div><span class="today-label" id="todayLabel"></span></div>
+        <div class="tools-grid">
+          <button class="tool-card receipt-card" data-go="receipt"><span class="tool-art receipt-art"><span>▤</span><i>✦</i></span><span class="tool-copy"><small>MAKE IT OFFICIAL</small><strong>Create a receipt</strong><span>Put the details in, then send it by WhatsApp.</span></span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card debt-card" data-go="debts"><span class="tool-art debt-art"><span>◷</span><i>+</i></span><span class="tool-copy"><small>KEEP IT IN SIGHT</small><strong>Track a balance</strong><span>Remember who owes what, and what’s been paid.</span></span><span class="tool-arrow">↗</span></button>
+          <button class="tool-card delivery-card" data-go="delivery"><span class="tool-art delivery-art"><span>↗</span><i>✦</i></span><span class="tool-copy"><small>QUOTE WITH CONFIDENCE</small><strong>Work out delivery</strong><span>Get a quick fee from distance and your rate.</span></span><span class="tool-arrow">↗</span></button>
+        </div>
+        <footer class="page-foot"><span>Made for the people making things happen.</span><span>Your information stays on this device <b>•</b></span></footer>
+      </section>
+
+      <section class="view" id="view-receipt">
+        <div class="page-title"><div><div class="eyebrow">A CLEAR RECORD FOR EVERY SALE</div><h1>Make a receipt</h1><p class="intro">Add the sale details. You can print it or send it to your customer.</p></div><span class="title-illustration">▤</span></div>
+        <div class="two-column">
+          <form class="panel form-panel" id="receiptForm">
+            <div class="panel-heading"><div><h2>Sale details</h2><p>Fill in what you know. The rest is optional.</p></div><span class="step-pill">01 / RECEIPT</span></div>
+            <label>Customer name <span class="optional">OPTIONAL</span><input id="receiptCustomer" placeholder="e.g. Amara Okafor"></label>
+            <div class="form-row"><label>Item or service<input id="itemName" placeholder="e.g. Handmade tote bag" required></label><label class="qty-field">Qty<input id="itemQty" type="number" min="1" value="1" required></label></div>
+            <div class="form-row"><label>Price per item<input id="itemPrice" type="number" min="0" step="0.01" placeholder="0.00" required></label><label>Discount <span class="optional">OPTIONAL</span><input id="receiptDiscount" type="number" min="0" step="0.01" value="0"></label></div>
+            <div class="form-row"><label>Delivery fee <span class="optional">OPTIONAL</span><input id="receiptDelivery" type="number" min="0" step="0.01" value="0"></label><label>Payment status<select id="paymentStatus"><option>Paid</option><option>Part paid</option><option>Unpaid</option></select></label></div>
+            <label>Extra note <span class="optional">OPTIONAL</span><input id="receiptNote" placeholder="Thank you for supporting my business!"></label>
+            <div class="form-actions"><button class="button button-light" type="reset">Clear</button><button class="button button-primary" type="submit">Create receipt <span>→</span></button></div>
+          </form>
+          <div class="panel preview-panel"><div class="panel-heading"><div><h2>Receipt preview</h2><p>Ready to print or share.</p></div><span class="preview-dot"></span></div>
+            <div class="receipt-paper" id="receiptPreview"><div class="receipt-brand"><span class="brand-mark">s.</span><div><strong id="previewBusiness">Your business</strong><small id="previewContact">Sales receipt</small></div></div><div class="receipt-rule"></div><div class="receipt-meta"><span>RECEIPT</span><span id="previewDate"></span></div><p class="receipt-customer" id="previewCustomer">Thank you for your order!</p><div class="receipt-line"><span id="previewItem">Your item goes here</span><span id="previewItemTotal">₦0.00</span></div><div class="receipt-breakdown"><div><span>Subtotal</span><span id="previewSubtotal">₦0.00</span></div><div><span>Discount</span><span id="previewDiscount">− ₦0.00</span></div><div><span>Delivery</span><span id="previewDelivery">₦0.00</span></div></div><div class="receipt-total"><span>Total</span><strong id="previewTotal">₦0.00</strong></div><div class="receipt-status" id="previewStatus">PAID</div><p class="receipt-thanks" id="previewNote">Thanks for shopping small ✿</p></div>
+            <div class="preview-actions"><button class="button button-primary full" id="shareReceipt" type="button">Share receipt <span>↗</span></button><button class="button button-light full" id="printReceipt" type="button">Print receipt</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="view-debts">
+        <div class="page-title"><div><div class="eyebrow">A GENTLE WAY TO KEEP TRACK</div><h1>Customer balances</h1><p class="intro">Keep a note of what’s due and update it when someone pays.</p></div><span class="title-illustration debt-title">◷</span></div>
+        <div class="debt-summary"><div class="debt-summary-icon">↗</div><div><small>TOTAL STILL TO COLLECT</small><strong id="debtPageTotal">₦0</strong></div><span class="summary-divider"></span><div><small>OPEN BALANCES</small><strong id="debtPageCount">0</strong></div><div class="summary-flower">✿</div></div>
+        <div class="debt-layout"><form class="panel form-panel debt-form" id="debtForm"><div class="panel-heading"><div><h2>Add a balance</h2><p>Just the details you’ll need later.</p></div><span class="step-pill">NEW NOTE</span></div><label>Customer name<input id="debtName" placeholder="e.g. Chidi" required></label><label>Phone number <span class="optional">OPTIONAL</span><input id="debtPhone" type="tel" placeholder="e.g. 080 1234 5678"></label><label>Amount still owing<input id="debtAmount" type="number" min="0.01" step="0.01" placeholder="0.00" required></label><label>What was it for? <span class="optional">OPTIONAL</span><input id="debtNote" placeholder="e.g. 2 shirts"></label><label>Due date <span class="optional">OPTIONAL</span><input id="debtDue" type="date"></label><button class="button button-primary full" type="submit">Save balance <span>→</span></button></form>
+          <div class="panel list-panel"><div class="panel-heading"><div><h2>Balances to follow up</h2><p>Your notes, saved on this device.</p></div><span class="list-count" id="listCount">0 NOTES</span></div><div class="debt-list" id="debtList"></div><div class="empty-state" id="debtEmpty"><span>✿</span><strong>All caught up starts here.</strong><p>Add a balance and it’ll show up in this list.</p></div></div></div>
+      </section>
+
+      <section class="view" id="view-delivery">
+        <div class="page-title"><div><div class="eyebrow">A QUICK, CLEAR QUOTE</div><h1>Delivery fees</h1><p class="intro">Use your own rates to work out a delivery fee in a few seconds.</p></div><span class="title-illustration delivery-title">↗</span></div>
+        <div class="delivery-layout"><form class="panel form-panel delivery-form" id="deliveryForm"><div class="panel-heading"><div><h2>Set up your quote</h2><p>Enter your usual rate and today’s distance.</p></div><span class="step-pill">QUICK MATH</span></div><label>Delivery distance <span class="unit-label">KM</span><div class="input-unit"><input id="distance" type="number" min="0" step="0.1" placeholder="e.g. 5"><span>km</span></div></label><div class="form-row"><label>Starting fee<input id="baseFee" type="number" min="0" step="0.01" placeholder="e.g. 500"></label><label>Fee per km<input id="perKm" type="number" min="0" step="0.01" placeholder="e.g. 150"></label></div><label>Extra charge <span class="optional">OPTIONAL</span><input id="extraFee" type="number" min="0" step="0.01" value="0" placeholder="Busy day, special handling…"></label><button class="button button-primary full" type="submit">Calculate fee <span>→</span></button><p class="formula-note">Starting fee + (distance × fee per km) + extra charge</p></form>
+          <div class="delivery-result"><div class="result-top"><span class="result-icon">✦</span><span class="step-pill">YOUR QUOTE</span></div><small>DELIVERY FEE</small><strong class="result-amount" id="deliveryTotal">₦—</strong><p id="deliveryMessage">Enter your rates and distance to get a quote.</p><div class="result-breakdown"><div><span>Starting fee</span><span id="resultBase">₦0</span></div><div><span>Distance fee</span><span id="resultDistance">₦0</span></div><div><span>Extra charge</span><span id="resultExtra">₦0</span></div></div><button class="button result-share" id="shareDelivery" type="button" disabled>Copy fee for customer <span>↗</span></button><div class="result-decoration">✿</div></div></div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="settingsDialog" class="settings-dialog"><form method="dialog" id="settingsForm"><div class="dialog-head"><div><div class="eyebrow">MAKE IT YOURS</div><h2>Business details</h2></div><button class="icon-button close-dialog" aria-label="Close">×</button></div><p class="dialog-copy">These details appear on your receipts. They stay saved in this browser.</p><label>Business name<input id="businessName" placeholder="e.g. Ada’s Studio"></label><label>Phone or social handle <span class="optional">OPTIONAL</span><input id="businessContact" placeholder="e.g. @adasstudio"></label><label>Currency<select id="businessCurrency"><option value="NGN">Nigerian naira (₦)</option><option value="GHS">Ghanaian cedi (GH₵)</option><option value="KES">Kenyan shilling (KSh)</option><option value="USD">US dollar ($)</option><option value="GBP">British pound (£)</option><option value="EUR">Euro (€)</option><option value="ZAR">South African rand (R)</option></select></label><div class="dialog-actions"><button class="button button-light" type="button" id="cancelSettings">Cancel</button><button class="button button-primary" type="submit">Save details</button></div></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
