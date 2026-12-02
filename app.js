@@ -25,7 +25,7 @@
     $('meta[name="theme-color"]').content = dark ? '#111713' : '#f7f6f2';
     if (save) storage.set('theme', dark ? 'dark' : 'light');
   }
-  applyTheme(storage.get('theme', 'light'));
+  applyTheme(storage.get('theme', 'dark'));
   $('#themeToggle').addEventListener('click', () => {
     const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme, true);
